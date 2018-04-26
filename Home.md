@@ -14,3 +14,11 @@ acacia <- read.csv("http://www.esapubs.org/archive/ecol/E095/064/ACACIA_DREPANOL
 ```
 
 
+
+
+## Loading a package
+This would need to be done each time you need the package
+
+```
+library(dplyr)
+```
