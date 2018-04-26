@@ -22,3 +22,17 @@ This would need to be done each time you need the package
 ```
 library(dplyr)
 ```
+
+
+
+## Here is something that is cool
+tjakdfa adfkajdfa
+
+```
+large_n_families <- avian %>%
+  filter(!is.na(M_mass), !is.na(F_mass)) %>%
+  group_by(Family) %>%
+  summarize(num_species = n())  %>%
+  filter(num_species > 25)
+```
+
