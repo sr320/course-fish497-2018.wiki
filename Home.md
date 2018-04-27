@@ -36,29 +36,29 @@ You could also load `library(tidyverse)` since tidyverse contains both dplyr and
 ## `data.frame` Inspections
 ### Size:
 
-#####to determine the number of rows and columns
+to determine the number of rows and columns
 
-`nrow(DATASET)`
+`nrow(acacia)`
 
-`ncol(DATASET)`
+`ncol(acacia)`
 
 ### Content:
 
-#####to determine either the first six rows (head) or the last six rows (tail)
+to determine either the first six rows (head) or the last six rows (tail)
 
-`head(DATASET)`
+`head(acacia)`
 
-`tail(DATASET)`
+`tail(acacia)`
 
 ### Summary
 
-##### to examine the structure of your table: class, length, content
+to examine the structure of your table: class, length, content
 
-`str(DATASET)` 
+`str(acacia)` 
 
-##### summary statistics for each column/variable
+summary statistics for each column/variable
 
-`summary(DATASET)` 
+`summary(acacia)` 
 
 
 
