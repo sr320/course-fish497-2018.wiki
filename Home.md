@@ -35,9 +35,13 @@ You could also load `library(tidyverse)` since tidyverse contains both dplyr and
 
 ## Inspecting data.frame objects
 ### Size:
-`nrow(DATASET)
+`nrow(DATASET)`  - shows number of rows
+`ncol(DATASET)`  - shows number of columns
 
-ncol(DATASET)`
+### Content:
+`head(DATASET)`  -shows first six rows
+`tail(DATASET)`  -shows last six rows
+
 
 
 
