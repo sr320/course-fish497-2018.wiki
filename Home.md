@@ -33,14 +33,33 @@ You could also load `library(tidyverse)` since tidyverse contains both dplyr and
      <geom_FUNCTION>(mapping = aes(<MAPPINGS>))`
 
 
-## Inspecting data.frame objects
+## `data.frame` Inspections
 ### Size:
-`nrow(DATASET)`  - shows number of rows
-`ncol(DATASET)`  - shows number of columns
+
+#####to determine the number of rows and columns
+
+`nrow(DATASET)`
+
+`ncol(DATASET)`
 
 ### Content:
-`head(DATASET)`  -shows first six rows
-`tail(DATASET)`  -shows last six rows
+
+#####to determine either the first six rows (head) or the last six rows (tail)
+
+`head(DATASET)`
+
+`tail(DATASET)`
+
+### Summary
+
+##### to examine the structure of your table: class, length, content
+
+`str(DATASET)` 
+
+##### summary statistics for each column/variable
+
+`summary(DATASET)` 
+
 
 
 
