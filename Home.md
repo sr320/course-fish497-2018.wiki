@@ -25,10 +25,19 @@ library(dplyr)
 ```
 You could also load `library(tidyverse)` since tidyverse contains both dplyr and ggplot.
 
-## ggplot basic template:
+
+
+## ggplot basic template
 
 `ggplot(data = <DATASET>) + 
      <geom_FUNCTION>(mapping = aes(<MAPPINGS>))`
+
+
+## Inspecting data.frame objects
+### Size:
+`nrow(DATASET)
+ncol(DATASET)`
+
 
 
 
