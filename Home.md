@@ -36,6 +36,7 @@ You could also load `library(tidyverse)` since tidyverse contains both dplyr and
 ## Inspecting data.frame objects
 ### Size:
 `nrow(DATASET)
+
 ncol(DATASET)`
 
 
