@@ -23,5 +23,13 @@ This would need to be done each time you need the package
 ```
 library(dplyr)
 ```
+You could also load `library(tidyverse)` since tidyverse contains both dplyr and ggplot.
+
+## ggplot basic template:
+
+`ggplot(data = <DATASET>) + 
+     <geom_FUNCTION>(mapping = aes(<MAPPINGS>))`
+
+
 
 
