@@ -27,7 +27,7 @@ You could also load `library(tidyverse)` since tidyverse contains both dplyr and
 
 ## Commenting within scripts
 
-a # is used to leave informative comments within an r script. 
+a `#` is used to leave informative comments within an r script. Comments are especially useful when looking at scripts written in the past.
 
 ```
 library(dplyr)   ###loading the dplyr package for use
