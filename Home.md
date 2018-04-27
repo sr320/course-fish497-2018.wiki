@@ -34,10 +34,12 @@ library(dplyr)   ###loading the dplyr package for use
 ```
 
 
-## ggplot basic template
+## `ggplot` basic template
 
-`ggplot(data = <DATASET>) + 
-     <geom_FUNCTION>(mapping = aes(<MAPPINGS>))`
+```
+ggplot(data = <DATASET>) + 
+     <geom_FUNCTION>(mapping = aes(<MAPPINGS>))
+```
 
 
 ## `data.frame` Inspections
