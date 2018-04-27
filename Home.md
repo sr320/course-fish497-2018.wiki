@@ -25,6 +25,13 @@ library(dplyr)
 ```
 You could also load `library(tidyverse)` since tidyverse contains both dplyr and ggplot.
 
+## Commenting within scripts
+
+a # is used to leave informative comments within an r script. 
+
+```
+library(dplyr)   ###loading the dplyr package for use
+```
 
 
 ## ggplot basic template
@@ -36,29 +43,41 @@ You could also load `library(tidyverse)` since tidyverse contains both dplyr and
 ## `data.frame` Inspections
 ### Size:
 
-to determine the number of rows and columns
+To determine the number of rows and columns
 
-`nrow(acacia)`
+```
+nrow(acacia)
+```
 
-`ncol(acacia)`
+```
+ncol(acacia)
+```
 
 ### Content:
 
-to determine either the first six rows (head) or the last six rows (tail)
+To determine either the first six rows (head) or the last six rows (tail)
 
-`head(acacia)`
+```
+head(acacia)
+```
 
-`tail(acacia)`
+```
+tail(acacia)
+```
 
 ### Summary
 
-to examine the structure of your table: class, length, content
+To examine the structure of your table: class, length, content
 
-`str(acacia)` 
+```
+str(acacia)
+``` 
 
-summary statistics for each column/variable
+Summary statistics for each column/variable
 
-`summary(acacia)` 
+```
+summary(acacia)
+``` 
 
 
 
