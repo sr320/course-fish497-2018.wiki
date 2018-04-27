@@ -81,6 +81,18 @@ Summary statistics for each column/variable
 summary(acacia)
 ``` 
 
+## `dplyr`
+
+### Pipes
+
+Takes the output of one function and sends it directly to next using `%>%`
+
+shortcut 
+
+* Mac : cmd + shift + M
+
+* PC : ctrl + shift + M
+
 
 
 
