@@ -88,17 +88,15 @@ summary(acacia)
 Takes the output of one function and sends it directly to next using `%>%`
 
 shortcut 
-
 * Mac : cmd + shift + M
-
 * PC : ctrl + shift + M
 
 So, instead of lengthy, step-by-step or hard to read, nested functions, you can use `%>%` to funnel the output into the proceeding function
 
 ```
 acacia %>%
-  filter(height > 1) %>%     ### keep rows where height is greater than 1, then...
-  select(year, treatment, site)   ### keep only year, treatment, and site columns
+  filter(height > 1) %>%            ### keep rows where height is greater than 1, then...
+  select(year, treatment, site)     ### keep only year, treatment, and site columns
 ```
 
 
