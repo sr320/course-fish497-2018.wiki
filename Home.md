@@ -100,7 +100,13 @@ acacia %>%
 ```
 
 
-
+---
+## Making x and y orientation in ggplot: To make x and y orientation, use the aes function. 
+ggplot(data = yourdataset, aes(x = xaxis, y = yaxis))
+##Below, using geom_point you can change the size, color, and alpha (or transparency)of your plot's points.
+##labs allows you to rename your labels to something more useful. scale allows you to scale your axis to logs.
+##
+ggplot(yourdataset, aes(x = xaxis, y = yaxis)) + geom_point(size = 5, color = "red", alpha = 0.5) + labs(x = "X Label", y = "Y Label", title = "X and Y Axis") + scale_x_log10("X Label") + scale_y_log10("Y Label")
 
 
 
