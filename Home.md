@@ -108,7 +108,24 @@ ggplot(data = yourdataset, aes(x = xaxis, y = yaxis))
 ##
 ggplot(yourdataset, aes(x = xaxis, y = yaxis)) + geom_point(size = 5, color = "red", alpha = 0.5) + labs(x = "X Label", y = "Y Label", title = "X and Y Axis") + scale_x_log10("X Label") + scale_y_log10("Y Label")
 
+## Arguments in aes()
 
+When using aes() to define mappings of a plot, select the columns to be used for the x and y axis (or just the x axis for a histogram).
+
+```
+ggplot(<DATASET>) +
+geom_point(mappings = aes(x = <COLUMN>, y = <COLUMN>))
+```
+
+To separate the data by formatting to a third variable, include that WITHIN the aes() function. If manually changing the formatting without adding another variable, list that argument AFTER the aes() function.
+
+```
+ggplot(<DATASET>) +
+geom_point(mappings = aes(x = <COLUMN>, y = <COLUMN>, color = <COLUMN>))
+
+ggplot(<DATASET>) +
+geom_point(mappings = aes(x = <COLUMN>, y = <COLUMN>), color = "red")
+```
 
 
 ## Committing an Edited Script
