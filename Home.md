@@ -111,3 +111,11 @@ ggplot(yourdataset, aes(x = xaxis, y = yaxis)) + geom_point(size = 5, color = "r
 
 
 
+## Committing an Edited Script
+
+After editing your script, make sure you save it!  It should be saved to a "scripts" folder in your directory.
+
+The script file should appear in your Git window with a blue "M", indicating the file is modified since the last commit. To commit the new version, check the staging box, click commit, add descriptive comments, and then click commit.
+
+Don't forget to upload your commits to your repository by pushing!
+
