@@ -33,22 +33,6 @@ a `#` is used to leave informative comments within an r script. Comments are esp
 library(dplyr)   ###loading the dplyr package for use
 ```
 
-
-## `ggplot` basic template
-
-```
-ggplot(data = <DATASET>) + 
-     <geom_FUNCTION>(mapping = aes(<MAPPINGS>))
-```
-To label x and y axis
-```
-aes(x = example, y = example)
-```
-To add color to the plot
-```
-aes(color = example)
-```
-
 ## `data.frame` Inspections
 ### Size:
 
@@ -105,17 +89,46 @@ acacia %>%
   filter(height > 1) %>%            ### keep rows where height is greater than 1, then...
   select(year, treatment, site)     ### keep only year, treatment, and site columns
 ```
-
-
 ---
-## Making x and y orientation in ggplot: To make x and y orientation, use the aes function. 
-ggplot(data = yourdataset, aes(x = xaxis, y = yaxis))
-##Below, using geom_point you can change the size, color, and alpha (or transparency)of your plot's points.
-##labs allows you to rename your labels to something more useful. scale allows you to scale your axis to logs.
-##
-ggplot(yourdataset, aes(x = xaxis, y = yaxis)) + geom_point(size = 5, color = "red", alpha = 0.5) + labs(x = "X Label", y = "Y Label", title = "X and Y Axis") + scale_x_log10("X Label") + scale_y_log10("Y Label")
 
-## Arguments in aes()
+## `ggplot2` 
+
+Basic template:
+```
+ggplot(data = <DATASET>) + 
+     <geom_FUNCTION>(mapping = aes(<MAPPINGS>))
+```
+To label x and y axis
+```
+aes(x = example, y = example)
+```
+To add color to the plot
+```
+aes(color = example)
+```
+
+**Making x and y orientation in ggplot:**
+ use the aes function. 
+```
+ggplot(data = yourdataset, aes(x = xaxis, y = yaxis))
+```
+
+Using geom_point you can change the size, color, and alpha (or transparency)of your plot's points.
+`labs` 
+allows you to rename your labels to something more useful. 
+`scale` 
+allows you to scale your axis to logs.
+
+example:
+```
+ggplot(yourdataset, aes(x = xaxis, y = yaxis)) + 
+    geom_point(size = 5, color = "red", alpha = 0.5) + 
+    labs(x = "X Label", y = "Y Label", title = "X and Y Axis") + 
+    scale_x_log10("X Label") + 
+    scale_y_log10("Y Label")
+```
+
+### Arguments in aes()
 
 When using aes() to define mappings of a plot, select the columns to be used for the x and y axis (or just the x axis for a histogram).
 
@@ -150,7 +163,7 @@ ggplot(data, mapping = aes(x, fill = color)) +
   geom_histogram(mapping = NULL, stat = "bin", bins = #) 
 ```
 
-
+---
 
 
 ## Committing an Edited Script
