@@ -141,7 +141,7 @@ ggplot(df, aes(x,y))+
 theme(axis.text.x=element_text(angle=90,hjust=1)
 ```
 
-**Bins in geom_hist()
+#### Bins in geom_hist()
 The bins are automatically set to 30 in the histogram, but sometimes this doesn't always show the data clearly
 to change the bins we have to adjust it in the mapping of geom_hist()
 
