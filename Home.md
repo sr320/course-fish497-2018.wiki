@@ -40,7 +40,14 @@ library(dplyr)   ###loading the dplyr package for use
 ggplot(data = <DATASET>) + 
      <geom_FUNCTION>(mapping = aes(<MAPPINGS>))
 ```
-
+To label x and y axis
+```
+aes(x = example, y = example)
+```
+To add color to the plot
+```
+aes(color = example)
+```
 
 ## `data.frame` Inspections
 ### Size:
