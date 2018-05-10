@@ -127,6 +127,17 @@ ggplot(<DATASET>) +
 geom_point(mappings = aes(x = <COLUMN>, y = <COLUMN>), color = "red")
 ```
 
+In ggplot2, if you are building a histogram and you want to rotate the x-axis labels to a 90 degree angle:
+
+```
+ggplot(df, aes(x,y))+
+theme(axis.text.x=element_text(angle=90,hjust=1)
+```
+
+
+
+
+
 
 ## Committing an Edited Script
 
@@ -135,4 +146,3 @@ After editing your script, make sure you save it!  It should be saved to a "scri
 The script file should appear in your Git window with a blue "M", indicating the file is modified since the last commit. To commit the new version, check the staging box, click commit, add descriptive comments, and then click commit.
 
 Don't forget to upload your commits to your repository by pushing!
-
