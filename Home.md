@@ -150,6 +150,9 @@ Don't forget to upload your commits to your repository by pushing!
 ## If you're having trouble reading in a file...
 
 Have you created an Rproj, and *is it open?* (If not, the data frame can't be opened via a relative path) 
+
 Is the data frame name in parentheses?
+
 Is the data frame saved in a directory within your project?
+
 If it's saved in a directory within your project directory (such as a "data" folder), you might have to put "data/" before the data frame name.
