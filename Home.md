@@ -184,13 +184,10 @@ Is the data frame saved in a directory within your project?
 
 If it's saved in a directory within your project directory (such as a "data" folder), you might have to put "data/" before the data frame name.
 
-```
----
 ## Navigating Git
 
 Where did my commit and commit message go?? 
 
 If you want to see where you added your commits to new changes you've made in git, click on the "History" button next to "Changes". You can also see your changes by clicking the "Diff" button in your Git panel.
 
-```
 
