@@ -91,6 +91,29 @@ acacia %>%
 ```
 ---
 
+### Data Manipulation
+
+`dplyr` makes use of simple verbs which help translate your thoughts into code.
+
+1. **Filter rows with** `filter` : subset rows within a data frame
+
+```
+filter(acacia, height == 1)    ### Keeps rows where height is equal to 1
+```
+
+2. **Add new columns with** `mutate`
+
+```
+mutate(acacia, area = width* length)   ### adds a new row, "area".
+```
+
+3. **Group rows by specific variable** with `group_by`
+
+```
+group_by(acacia, height)
+```
+
+
 ## `ggplot2` 
 
 Basic template:
