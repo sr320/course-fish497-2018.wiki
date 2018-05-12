@@ -107,7 +107,7 @@ filter(acacia, height == 1)    ### Keeps rows where height is equal to 1
 mutate(acacia, area = width* length)   ### adds a new row, "area".
 ```
 
-3. **Group rows by specific variable** with `group_by`
+3. **Group rows by specific variable with** `group_by`
 
 ```
 group_by(acacia, height)
