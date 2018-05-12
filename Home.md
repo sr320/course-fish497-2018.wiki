@@ -190,4 +190,8 @@ Where did my commit and commit message go??
 
 If you want to see where you added your commits to new changes you've made in git, click on the "History" button next to "Changes". You can also see your changes by clicking the "Diff" button in your Git panel.
 
+## Utilizing Git for version control
+
+Pushing commits to Git allows for cloud-based storage that can be retrieved by pulling the project to a local computer. Pushing should be done often in order to ensure that edits can be reversed, while pulling is useful for collaboration with others in a group.
+
 
